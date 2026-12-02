@@ -1,0 +1,26 @@
+# Build outputs & binaries
+build_game/
+build/
+out/
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.o
+*.obj
+*.pdb
+
+# Python & IDE caches
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+.vs/
+.idea/
+*.blend1
+
+# Runtime user save & scratch tiles
+savegame.txt
+assets/terrain/las_negras_terrarium.png
